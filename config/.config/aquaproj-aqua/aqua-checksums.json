@@ -101,18 +101,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Darwin_all.tar.gz",
-      "checksum": "E2C896685FCDB3EC255CE30E86AB073D56F3C02EB539061E749E98D9BE1FC2B6",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.4/goreleaser_Darwin_all.tar.gz",
+      "checksum": "AF253EA50BE928A73443895F97474F568A1A1E64EBCEB211F2809FB3DFECC8FE",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Linux_arm64.tar.gz",
-      "checksum": "CFCE0AFC7BCC14447DF211CC10C0012CFC395646070BCF23E840B16CBCE6D204",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.4/goreleaser_Linux_arm64.tar.gz",
+      "checksum": "90BC511F691C9703EE707FC3BCA7626EA5291A13EA1E5D098F034BF5385D3FA2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Linux_x86_64.tar.gz",
-      "checksum": "A36D5D7D07A5E538E052CEF2A9F93F1CD4AF493CF5A3712B9177C1EBE360F0E7",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.4/goreleaser_Linux_x86_64.tar.gz",
+      "checksum": "3B12CC7A097300FDB48AB71ACB594A18050161A59BE59FA63F688322BF082FE7",
       "algorithm": "sha256"
     },
     {
